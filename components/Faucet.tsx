@@ -39,13 +39,7 @@ export default function Faucet() {
       <div className="flex min-h-full items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
         <div className="w-full max-w-md space-y-8">
           <div>
-            <img className="mx-auto h-12 w-auto" src="logo.png" alt="Testnet Faucet" />
-            <h2 className="mt-6 text-center text-3xl font-bold tracking-tight text-gray-900">Testnet Faucet</h2>
-            <p className="mt-2 text-center text-sm text-gray-600">
-              <a href="https://github.com/orgs/0xDeploy/repositories" target="_blank" rel="noreferrer" className="font-medium text-indigo-600 hover:text-indigo-500">
-                Open Source
-              </a>
-            </p>
+            <img className="mx-auto h-12 w-auto" src="logo.svg" alt="Testnet Faucet" />
           </div>
           <form className="mt-8 space-y-6" onSubmit={handleSubmit}>
             <div className="-space-y-px rounded-md shadow-sm">
@@ -57,7 +51,11 @@ export default function Faucet() {
               <HCaptcha sitekey={process.env.NEXT_PUBLIC_HCAPTCHA_SITE_KEY as string} onVerify={(token, ekey) => handleVerificationSuccess(token, ekey)} />
             </div>
             <div>
-              <button disabled={isDisabled} type="submit" className="disabled:opacity-25 group relative flex w-full justify-center rounded-md border border-transparent bg-indigo-600 py-2 px-4 text-sm font-medium text-white hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
+              <button
+                disabled={isDisabled}
+                type="submit"
+                className="disabled:opacity-25 group relative flex w-full justify-center rounded-md border border-transparent bg-gradient-to-r from-[#80FFEA] to-[#49FF86] py-2 px-4 text-sm font-medium text-white hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-[#49FF86] focus:ring-offset-2"
+              >
                 Request Funds
               </button>
             </div>
