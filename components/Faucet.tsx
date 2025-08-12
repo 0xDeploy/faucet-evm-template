@@ -54,7 +54,7 @@ export default function Faucet() {
               <button
                 disabled={isDisabled}
                 type="submit"
-                className="disabled:opacity-25 group relative flex w-full justify-center rounded-md border border-transparent bg-gradient-to-r from-[#80FFEA] to-[#49FF86] py-2 px-4 text-sm font-medium text-white hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-[#49FF86] focus:ring-offset-2"
+                className="disabled:opacity-25 group relative flex w-full justify-center rounded-md border border-[#183C24] bg-[#49FF86] py-2 px-4 text-sm font-medium text-[#183C24] hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-[#49FF86] focus:ring-offset-2"
               >
                 Request Funds
               </button>
